@@ -16,7 +16,7 @@
 
 **Data Engineer** working with **Python · Scala · Apache Spark · PySpark · AWS**, with a strong passion for **Android & Kotlin Multiplatform** development.
 
-Currently a 4th-year student at **BSUIR** (Belarusian State University of Informatics and Radioelectronics). Alongside building scalable data pipelines and cloud workflows, I enjoy crafting modern mobile and cross-platform applications with clean architecture—and occasionally diving into low-level systems programming.
+Currently a 4th-year student at **BSUIR** (Belarusian State University of Informatics and Radioelectronics). Alongside building scalable data pipelines, I enjoy crafting modern mobile and cross-platform applications with clean architecture — and occasionally diving into low-level systems programming.
 
 ---
 
