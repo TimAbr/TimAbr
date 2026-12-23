@@ -2,7 +2,7 @@
 
 # Timur Abrashyn
 
-### Data Engineer · Python • Scala • Spark • AWS | Android & KMP Enthusiast
+### Data Engineer · Python • Scala • Spark • AWS
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/timur-abrashyn-6729543b3)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/timaabr)
